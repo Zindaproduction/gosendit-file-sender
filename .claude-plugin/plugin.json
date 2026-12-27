@@ -1,0 +1,28 @@
+{
+  "name": "gosendit-file-sender",
+  "displayName": "GoSendIt File Sender",
+  "version": "1.0.0",
+  "description": "Send large files to people by email as a secure page, with an optional password and expiry, see when they were opened, and keep files in your own storage.",
+  "author": {
+    "name": "GoSendIt",
+    "url": "https://gosendit.co.uk"
+  },
+  "homepage": "https://gosendit.co.uk/claude.php",
+  "license": "MIT",
+  "keywords": [
+    "file transfer",
+    "large files",
+    "send files",
+    "file sharing",
+    "cloud storage"
+  ],
+  "privacyPolicyUrl": "https://gosendit.co.uk/privacy.php",
+  "repository": "https://github.com/Zindaproduction/gosendit-file-sender",
+  "icon": "./.claude-plugin/icon.png",
+  "mcpServers": {
+    "gosendit": {
+      "type": "http",
+      "url": "https://gosendit.co.uk/mcp"
+    }
+  }
+}

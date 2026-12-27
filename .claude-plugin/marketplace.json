@@ -1,0 +1,14 @@
+{
+  "name": "gosendit",
+  "owner": {
+    "name": "GoSendIt",
+    "url": "https://gosendit.co.uk"
+  },
+  "plugins": [
+    {
+      "name": "gosendit-file-sender",
+      "source": "./",
+      "description": "Send large files to people by email as a secure page, with an optional password and expiry, see when they were opened, and keep files in your own storage."
+    }
+  ]
+}
